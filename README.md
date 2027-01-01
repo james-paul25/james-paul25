@@ -37,11 +37,11 @@
 ### Recent pull requests
 
 <!-- prs start -->
+- [fix: correct Excel visit times and missing manual feedback data](https://github.com/lea-labrador/VISITRAK_SYSTEM/pull/4) in `lea-labrador/VISITRAK_SYSTEM` (merged)
 - [feat: add helper for encoding manual feedback](https://github.com/lea-labrador/VISITRAK_SYSTEM/pull/3) in `lea-labrador/VISITRAK_SYSTEM` (merged)
 - [Fix/concern](https://github.com/lea-labrador/VISITRAK_SYSTEM/pull/2) in `lea-labrador/VISITRAK_SYSTEM` (merged)
 - [payor bayot](https://github.com/james-paul25/ticket-booking-system/pull/2) in `james-paul25/ticket-booking-system` (merged)
 - [jp](https://github.com/lea-labrador/VISITRAK_SYSTEM/pull/1) in `lea-labrador/VISITRAK_SYSTEM` (closed)
-- [Rules2.0](https://github.com/james-paul25/truthlens-backend/pull/8) in `james-paul25/truthlens-backend` (merged)
 <!-- prs end -->
 
 </td>
@@ -50,7 +50,8 @@
 ### Recent commits
 
 <!-- commits start -->
-_No recent commits._
+- [Merge pull request #4 from lea-labrador/fix/feedback](https://github.com/lea-labrador/VISITRAK_SYSTEM/commit/20e4d99629e90e3b2184f9a98425938771137f02) in `lea-labrador/VISITRAK_SYSTEM` · 2027-01-01
+- [fix(analytics): correct Excel cost averaging and office list](https://github.com/lea-labrador/VISITRAK_SYSTEM/commit/24ea44179e28eec8e24c5a351a55b564e9e75050) in `lea-labrador/VISITRAK_SYSTEM` · 2027-01-01
 <!-- commits end -->
 
 </td>
